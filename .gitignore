@@ -1,0 +1,37 @@
+# 数据文件
+data/raw/
+data/processed/
+*.pkl
+*.joblib
+*.h5
+*.npy
+*.npz
+
+# 缓存和临时文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# 环境文件
+.env
+.venv
+venv/
+ENV/
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志文件
+logs/
+*.log
+
+# 大型网络文件
+*.graphml
+*.gexf
+*.gml
